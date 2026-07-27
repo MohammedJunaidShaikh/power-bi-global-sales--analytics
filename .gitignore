@@ -1,0 +1,12 @@
+# Power BI temp/lock files
+~$*.pbix
+*.pbix.lock
+.pbi/
+*.pbit.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
